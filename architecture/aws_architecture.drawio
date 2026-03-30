@@ -1,0 +1,335 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36" version="26.2.10" pages="3">
+  <diagram name="Page-1" id="vhhi4JhF3pW-9jFOFBgG">
+    <mxGraphModel dx="1051" dy="601" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="d8iczVPzXJVrrsQhAICp-30" value="&lt;span&gt;&lt;b&gt;Data Visualization&lt;/b&gt;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="650" y="340" width="270" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="d8iczVPzXJVrrsQhAICp-9" value="&lt;b&gt;Data Analysis&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="950" y="120" width="270" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="d8iczVPzXJVrrsQhAICp-19" value="&lt;span&gt;&lt;b&gt;Machine Learning&lt;/b&gt;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="350" y="230" width="720" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="OreINDqczXMSzeXT37Le-8" value="&lt;b&gt;Data Preprocessing&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="950" y="10" width="270" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="G8NHg5_HHB3eP7J1qonE-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="G8NHg5_HHB3eP7J1qonE-1" target="G8NHg5_HHB3eP7J1qonE-10" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G8NHg5_HHB3eP7J1qonE-1" value="Start" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+          <mxGeometry x="350" y="30" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OreINDqczXMSzeXT37Le-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="G8NHg5_HHB3eP7J1qonE-10" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650.0000000000002" y="60.00000000000006" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G8NHg5_HHB3eP7J1qonE-10" value="Finding the&lt;div&gt;Dataset&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+          <mxGeometry x="500" y="30" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="G8NHg5_HHB3eP7J1qonE-20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="G8NHg5_HHB3eP7J1qonE-16" target="G8NHg5_HHB3eP7J1qonE-19" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G8NHg5_HHB3eP7J1qonE-16" value="Data Cleaning&lt;div&gt;(HiveQL)&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+          <mxGeometry x="950" y="30" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="G8NHg5_HHB3eP7J1qonE-22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="G8NHg5_HHB3eP7J1qonE-19" target="G8NHg5_HHB3eP7J1qonE-21" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G8NHg5_HHB3eP7J1qonE-19" value="Data Transformation&lt;div&gt;(HiveQL)&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+          <mxGeometry x="1100" y="30" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OreINDqczXMSzeXT37Le-10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="G8NHg5_HHB3eP7J1qonE-21" target="OreINDqczXMSzeXT37Le-9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G8NHg5_HHB3eP7J1qonE-21" value="Saving&lt;div&gt;Preprocessed Data&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+          <mxGeometry x="1250" y="30" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OreINDqczXMSzeXT37Le-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="OreINDqczXMSzeXT37Le-3" target="OreINDqczXMSzeXT37Le-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OreINDqczXMSzeXT37Le-3" value="Data Storage&lt;div&gt;(AWS S3)&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+          <mxGeometry x="650" y="30" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OreINDqczXMSzeXT37Le-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="OreINDqczXMSzeXT37Le-4" target="G8NHg5_HHB3eP7J1qonE-16" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OreINDqczXMSzeXT37Le-4" value="EMR Cluster Setup&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(Hadoop / Hive)&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+          <mxGeometry x="800" y="30" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d8iczVPzXJVrrsQhAICp-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="OreINDqczXMSzeXT37Le-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1220" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OreINDqczXMSzeXT37Le-9" value="EMR Cluster Setup&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(Spark)&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+          <mxGeometry x="1250" y="140" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d8iczVPzXJVrrsQhAICp-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="d8iczVPzXJVrrsQhAICp-1" target="d8iczVPzXJVrrsQhAICp-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="800" y="169.5" as="sourcePoint" />
+            <mxPoint x="725" y="169.5" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d8iczVPzXJVrrsQhAICp-1" value="EDA&lt;div&gt;(PySpark)&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="140" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d8iczVPzXJVrrsQhAICp-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="d8iczVPzXJVrrsQhAICp-3" target="d8iczVPzXJVrrsQhAICp-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d8iczVPzXJVrrsQhAICp-3" value="RFM&lt;div&gt;(PySpark)&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="950" y="140" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d8iczVPzXJVrrsQhAICp-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="d8iczVPzXJVrrsQhAICp-5" target="d8iczVPzXJVrrsQhAICp-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d8iczVPzXJVrrsQhAICp-5" value="Saving&lt;div&gt;RFM Metrics&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="800" y="140" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d8iczVPzXJVrrsQhAICp-12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="d8iczVPzXJVrrsQhAICp-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="620" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d8iczVPzXJVrrsQhAICp-7" value="EMR Cluster Setup&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(Spark)&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="650" y="140" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d8iczVPzXJVrrsQhAICp-11" value="Studio/&lt;div&gt;Workspace&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="500" y="140" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d8iczVPzXJVrrsQhAICp-18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="d8iczVPzXJVrrsQhAICp-15" target="d8iczVPzXJVrrsQhAICp-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d8iczVPzXJVrrsQhAICp-15" value="Spark MLlib&lt;div&gt;(ML Library)&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="350" y="250" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d8iczVPzXJVrrsQhAICp-17" value="Clustering Models&lt;div&gt;(K-Means, GMM &amp;amp;&lt;/div&gt;&lt;div&gt;Bisecting K-Means)&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="500" y="250" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d8iczVPzXJVrrsQhAICp-25" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="d8iczVPzXJVrrsQhAICp-22" target="d8iczVPzXJVrrsQhAICp-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d8iczVPzXJVrrsQhAICp-22" value="Evaluating the&lt;div&gt;models&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="650" y="250" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="d8iczVPzXJVrrsQhAICp-24" target="y03_Advk8ftRPMwwuGTv-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d8iczVPzXJVrrsQhAICp-24" value="Cluster&lt;div&gt;Statistics&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="800" y="250" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="d8iczVPzXJVrrsQhAICp-11" target="d8iczVPzXJVrrsQhAICp-13">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="280" as="sourcePoint" />
+            <mxPoint x="785" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="d8iczVPzXJVrrsQhAICp-13">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d8iczVPzXJVrrsQhAICp-13" value="PySpark&lt;div&gt;Kernel&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="350" y="140" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="y03_Advk8ftRPMwwuGTv-8" target="y03_Advk8ftRPMwwuGTv-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-8" value="Naming the&lt;div&gt;clusters&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="950" y="250" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="y03_Advk8ftRPMwwuGTv-10" target="y03_Advk8ftRPMwwuGTv-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-10" value="Saving&lt;div&gt;Cluster Labels&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="250" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="y03_Advk8ftRPMwwuGTv-12" target="y03_Advk8ftRPMwwuGTv-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-12" value="AWS&lt;div&gt;Sagemaker&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="1250" y="250" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="y03_Advk8ftRPMwwuGTv-14" target="y03_Advk8ftRPMwwuGTv-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-14" value="User/&lt;div&gt;Studio&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="1250" y="360" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="y03_Advk8ftRPMwwuGTv-16" target="y03_Advk8ftRPMwwuGTv-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-16" value="JupyterLab" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="360" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="y03_Advk8ftRPMwwuGTv-18" target="y03_Advk8ftRPMwwuGTv-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-18" value="Python&lt;div&gt;Kernel&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="950" y="360" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="y03_Advk8ftRPMwwuGTv-20" target="y03_Advk8ftRPMwwuGTv-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-20" value="Matplotlib,&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Seaborn&lt;/span&gt;&lt;div&gt;(Python Visualization&lt;/div&gt;&lt;div&gt;Libraries)&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="800" y="360" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-25" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="y03_Advk8ftRPMwwuGTv-22" target="y03_Advk8ftRPMwwuGTv-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-22" value="Different Plots&lt;div&gt;(Scatter Plot,&lt;/div&gt;&lt;div&gt;Box Plot etc)&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="650" y="360" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-27" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="y03_Advk8ftRPMwwuGTv-24" target="y03_Advk8ftRPMwwuGTv-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-24" value="Saving&lt;div&gt;the images&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="500" y="360" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-26" value="End" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="350" y="360" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y03_Advk8ftRPMwwuGTv-28" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="d8iczVPzXJVrrsQhAICp-17" target="d8iczVPzXJVrrsQhAICp-22">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="290" as="sourcePoint" />
+            <mxPoint x="510" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="nmrdjBTSlp9HM5AFhTWc" name="Page-2">
+    <mxGraphModel dx="1212" dy="694" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="5pKiuqtsiJ4he3vPnXLe-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="mbu25QteydSJl0VY-VR--1" target="5pKiuqtsiJ4he3vPnXLe-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mbu25QteydSJl0VY-VR--1" value="AWS S3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="350" y="30" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3kCafucBFk0qIDg4rG70-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="_fkXNMhLffSrv2BnAW9G-1" target="3kCafucBFk0qIDg4rG70-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_fkXNMhLffSrv2BnAW9G-1" value="Cloudshell" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="950" y="30" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="5pKiuqtsiJ4he3vPnXLe-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="5pKiuqtsiJ4he3vPnXLe-1" target="5pKiuqtsiJ4he3vPnXLe-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5pKiuqtsiJ4he3vPnXLe-1" value="EMR&lt;div&gt;(Hadoop / Hive)&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="550" y="30" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="5pKiuqtsiJ4he3vPnXLe-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="5pKiuqtsiJ4he3vPnXLe-3" target="_fkXNMhLffSrv2BnAW9G-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5pKiuqtsiJ4he3vPnXLe-3" value="HiveQL" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="750" y="30" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3kCafucBFk0qIDg4rG70-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="3kCafucBFk0qIDg4rG70-1" target="3kCafucBFk0qIDg4rG70-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3kCafucBFk0qIDg4rG70-1" value="EMR&lt;div&gt;(Spark)&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="950" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3kCafucBFk0qIDg4rG70-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="3kCafucBFk0qIDg4rG70-3" target="3kCafucBFk0qIDg4rG70-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3kCafucBFk0qIDg4rG70-3" value="Cluster Studio &amp;amp;&lt;div&gt;Workspace&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="750" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3kCafucBFk0qIDg4rG70-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="3kCafucBFk0qIDg4rG70-5" target="3kCafucBFk0qIDg4rG70-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3kCafucBFk0qIDg4rG70-5" value="PySpark&lt;div&gt;Kernel&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="550" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3kCafucBFk0qIDg4rG70-10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="3kCafucBFk0qIDg4rG70-7" target="3kCafucBFk0qIDg4rG70-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3kCafucBFk0qIDg4rG70-7" value="Spark MLlib" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="350" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="pPhqb0Tsw1oikYLejjm--2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="3kCafucBFk0qIDg4rG70-9" target="pPhqb0Tsw1oikYLejjm--1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3kCafucBFk0qIDg4rG70-9" value="AWS&lt;div&gt;SageMaker&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="350" y="290" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="pPhqb0Tsw1oikYLejjm--4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="pPhqb0Tsw1oikYLejjm--1" target="pPhqb0Tsw1oikYLejjm--3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pPhqb0Tsw1oikYLejjm--1" value="JupyterLab" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="550" y="290" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="pPhqb0Tsw1oikYLejjm--6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="pPhqb0Tsw1oikYLejjm--3" target="pPhqb0Tsw1oikYLejjm--5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pPhqb0Tsw1oikYLejjm--3" value="Python&lt;div&gt;Kernel&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="750" y="290" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="pPhqb0Tsw1oikYLejjm--5" value="Matplotlib &amp;amp;&lt;div&gt;Seaborn&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="950" y="290" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ZD0mwiyTq5waQgIyFVOf" name="Page-3">
+    <mxGraphModel dx="788" dy="451" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="47GUaMAZqeBtZiVSPrTp-24" value="Python Code using Matplotlib&lt;div&gt;&amp;amp; Seaborn&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="50" y="430" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="47GUaMAZqeBtZiVSPrTp-41" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="47GUaMAZqeBtZiVSPrTp-27" target="47GUaMAZqeBtZiVSPrTp-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="47GUaMAZqeBtZiVSPrTp-27" value="AWS&lt;div&gt;SageMaker&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="220" y="430" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="47GUaMAZqeBtZiVSPrTp-40" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="47GUaMAZqeBtZiVSPrTp-28" target="47GUaMAZqeBtZiVSPrTp-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="47GUaMAZqeBtZiVSPrTp-28" value="PySpark Code using Dataframe&lt;div&gt;&amp;amp; SparkMLlib&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="390" y="430" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="47GUaMAZqeBtZiVSPrTp-39" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="47GUaMAZqeBtZiVSPrTp-29" target="47GUaMAZqeBtZiVSPrTp-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="47GUaMAZqeBtZiVSPrTp-29" value="EMR Cluster&lt;div&gt;(Spark)&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="560" y="430" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="47GUaMAZqeBtZiVSPrTp-38" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="47GUaMAZqeBtZiVSPrTp-30" target="47GUaMAZqeBtZiVSPrTp-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="47GUaMAZqeBtZiVSPrTp-30" value="AWS&lt;div&gt;Cloudshell&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="560" y="320" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="47GUaMAZqeBtZiVSPrTp-37" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="47GUaMAZqeBtZiVSPrTp-31" target="47GUaMAZqeBtZiVSPrTp-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="47GUaMAZqeBtZiVSPrTp-31" value="Hive Queries" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="390" y="320" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="47GUaMAZqeBtZiVSPrTp-36" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="47GUaMAZqeBtZiVSPrTp-32" target="47GUaMAZqeBtZiVSPrTp-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="47GUaMAZqeBtZiVSPrTp-32" value="EMR&amp;nbsp;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); background-color: transparent;&quot;&gt;Cluster&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(Hive)&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="220" y="320" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="47GUaMAZqeBtZiVSPrTp-35" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="47GUaMAZqeBtZiVSPrTp-33" target="47GUaMAZqeBtZiVSPrTp-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="47GUaMAZqeBtZiVSPrTp-33" value="AWS S3&lt;div&gt;Bucket&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;labelBackgroundColor=default;fontColor=#000033;" vertex="1" parent="1">
+          <mxGeometry x="50" y="320" width="100" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

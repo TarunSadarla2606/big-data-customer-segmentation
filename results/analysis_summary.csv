@@ -1,0 +1,22 @@
+analysis_section,metric,value,notes
+Dataset,Total raw records,541909,Online Retail UCI dataset
+Dataset,After cleaning,~499000,Cleaned version on S3 (Ecommerce_Final_Cleaned.csv)
+Dataset,Date range,Dec 2010 – Dec 2011,13 months
+Dataset,Countries,38 unique countries,
+EDA,Total unique customers,~4400,Across all countries
+EDA,UK unique customers,3920,~89% of all customers
+EDA,UK total quantity sold,4666030,Largest by far
+EDA,UK total revenue,£8907239,~88% of total revenue
+EDA,2nd country by revenue (EIRE),£285647,~2.8% of total
+EDA,Most frequent product,WHITE HANGING HEART T-LIGHT HOLDER,2446 transactions
+EDA,Top customer by revenue (ID 16547),£1772220,Single customer
+EDA,Top customer invoice count (ID 16547),2189 invoices,
+Monthly Revenue,Dec 2010,£833106,Start of dataset
+Monthly Revenue,Sep 2011,£1019687,Strong Q3
+Monthly Revenue,Oct 2011,£1070704,Growing Q4
+Monthly Revenue,Nov 2011,£1461756,Peak month
+Monthly Revenue,Dec 2011,£433668,Partial month only
+Statistical,Highest avg invoice revenue (Singapore),£5627.85,Per invoice
+Statistical,Highest quantity std dev (Japan),183.17,
+RFM Output,Saved to S3,s3://project-tarun/Output/,CSV format
+Clustering (Ramyasri),Method,K-Means + Bisecting K-Means on RFM,PySpark MLlib
